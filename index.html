@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef3f8;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #2c3e50;
+    }
+
+    input {
+      padding: 10px;
+      width: 70%;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 11px 18px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .result, .log {
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 8px;
+      background: #f5f5f5;
+    }
+
+    .success {
+      background: #dff7df;
+    }
+
+    .error {
+      background: #ffdede;
+    }
+
+    .api-speed {
+      margin-top: 8px;
+      padding: 8px;
+      background: #e9f2ff;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Dashboard</h1>
+
+    <p>Введіть місто:</p>
+
+    <input id="cityInput" type="text" placeholder="Наприклад: Kyiv" />
+    <button id="getWeatherBtn">Отримати погоду</button>
+
+    <div id="result" class="result">
+      Тут буде результат найшвидшого API.
+    </div>
+
+    <div id="log" class="log">
+      Лог швидкості API зʼявиться тут.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
